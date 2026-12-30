@@ -1,6 +1,6 @@
 # Normalizzazione bookshop_db
 
-Il presente esercizio ha l'obiettivo di analizzare e normalizzare i dati contenuti nel file [sales_raw.csv](Base/Normalizzazione-bookshop_db/sales_raw.csv), attraverso la progettazione e la realizzazione di un database relazionale in PostgreSQL.
+Il presente esercizio ha l'obiettivo di analizzare e normalizzare i dati contenuti nel file [sales_raw.csv](sales_raw.csv), attraverso la progettazione e la realizzazione di un database relazionale in PostgreSQL.
 
 **Dati grezzi**
 
