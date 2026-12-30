@@ -1,0 +1,6 @@
+"sale_id","sale_date","customer_name","customer_email","customer_city","book_isbn","book_title","author_name","author_nationality","genre","quantity","unit_price","staff_name","staff_role"
+1,"2025-01-15","Clara Mensah","clara@email.com","London","978-0-7432-7356-5","Sapiens","Yuval Noah Harari","Israeli","Non-Fiction",2,12.99,"James Webb","Sales Assistant"
+2,"2025-01-15","Tom Hargreaves","tom@email.com","Manchester","978-0-14-028329-7","Thinking, Fast Slow","Daniel Kahneman","American","Non-Fiction",1,10.99,"James Webb","Sales Assistant"
+3,"2025-01-16","Clara Mensah","clara@email.com","London","978-0-7432-7356-5","Sapiens","Yuval Noah Harari","Israeli","Non-Fiction",1,12.99,"Priya Nair","Senior Associate"
+4,"2025-01-17","Ben Okafor","ben@email.com","Bristol","978-1-78633-127-7","Educated","Tara Westover","American","Memoir",3,9.99,"Priya Nair","Senior Associate"
+5,"2025-01-17","Tom Hargreaves","tom@email.com","Manchester","978-0-14-028329-7","Thinking, Fast Slow","Daniel Kahneman","American","Non-Fiction",2,10.99,"James Webb","Sales Assistant"
