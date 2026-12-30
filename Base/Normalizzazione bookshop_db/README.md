@@ -1,1 +1,2 @@
+# Normalizzazione bookshop_db
 
