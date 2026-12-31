@@ -90,5 +90,5 @@ Per prima cosa, ho creato un nuovo database denominato `bookshop_db`.
 
 Successivamente, ho predisposto uno [script SQL](main.sql) contenente:
 
-- Le istruzioni DDL (*Data Definition Language*) necessarie alla creazione delle tabelle e alla definizione dei vincoli di integrità referenziale.
+- Le istruzioni DDL necessarie alla creazione delle tabelle e alla definizione dei vincoli di integrità referenziale.
 - Le istruzioni `\copy` di PostgreSQL, eseguite tramite `psql`, per importare i dati dai rispettivi file CSV nelle tabelle del database.
